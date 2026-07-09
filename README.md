@@ -43,7 +43,7 @@ Hi, I'm Comfort Agwu, an aspiring DevOps Engineer passionate about building reli
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Comfort Agwu89/My-portfolio-.git
+   git clone https://github.com/ComfortAgwu89/My-portfolio-.git
    ```
 
 2. Navigate into the project folder.
