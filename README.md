@@ -8,7 +8,7 @@ Hi, I'm Comfort Agwu, an aspiring DevOps Engineer passionate about building reli
 
 ## Live Demo
 
-🔗 https://
+🔗 https://git@github.com:ComfortAgwu89/My-portfolio-.git
 
 ## Tech Stack
 
@@ -43,7 +43,7 @@ Hi, I'm Comfort Agwu, an aspiring DevOps Engineer passionate about building reli
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
+   git clone https://github.com/Comfort Agwu89/My-portfolio-.git
    ```
 
 2. Navigate into the project folder.
@@ -60,7 +60,7 @@ Hi, I'm Comfort Agwu, an aspiring DevOps Engineer passionate about building reli
 
 ## Connect With Me
 
-- LinkedIn: https://linkedin.com/in/your-profile
+- LinkedIn: https://linkedin.com/in/comfortagwu
 - GitHub: https://github.com/ComfortAgwu89
 
-#MIT
+
